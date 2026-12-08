@@ -1,0 +1,34 @@
+{
+  "name": "botz",
+  "description": "The Bold Minds Claude Code plugins: advize, appz, skillz and rulez. Each lives in its own repository; this catalog installs any of them from one place.",
+  "owner": {
+    "name": "Bold Minds"
+  },
+  "plugins": [
+    {
+      "name": "advize",
+      "description": "Advisor sessions, one per area of your life: life, money, story, business, career. Advises and prepares; never acts on your behalf.",
+      "source": { "source": "github", "repo": "bold-minds/advize_botz" },
+      "category": "productivity"
+    },
+    {
+      "name": "appz",
+      "description": "Builds software from its design: requirements, milestones, stories and tests-first code, one delivery step at a time.",
+      "source": { "source": "github", "repo": "bold-minds/appz_botz" },
+      "category": "development",
+      "dependencies": ["skillz"]
+    },
+    {
+      "name": "skillz",
+      "description": "Write skills and run them well: write a skill and test it like code, check work against its skills, settle or hand back a question, capture intent, check evidence.",
+      "source": { "source": "github", "repo": "bold-minds/skillz_botz" },
+      "category": "productivity"
+    },
+    {
+      "name": "rulez",
+      "description": "Holds every rule Claude is under by the mechanism that actually enforces it: hooks, permissions and gates, each graded A+ to F.",
+      "source": { "source": "github", "repo": "bold-minds/rulez_botz" },
+      "category": "productivity"
+    }
+  ]
+}
